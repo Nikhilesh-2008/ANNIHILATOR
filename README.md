@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0724-find-pivot-index) |
 | [1002-find-common-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1004-max-consecutive-ones-iii) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1441-build-an-array-with-stack-operations) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0066-plus-one) |
 | [0728-self-dividing-numbers](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0728-self-dividing-numbers) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2409-count-days-spent-together](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2409-count-days-spent-together) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3411-maximum-subarray-with-equal-products) |
