@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2295-replace-elements-in-an-array) |
+| [3024-type-of-triangle](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3024-type-of-triangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2409-count-days-spent-together](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2409-count-days-spent-together) |
+| [3024-type-of-triangle](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3024-type-of-triangle) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3024-type-of-triangle](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3024-type-of-triangle) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Game Theory
 |  |
@@ -218,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1441-build-an-array-with-stack-operations) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
