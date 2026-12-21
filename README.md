@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0073-set-matrix-zeroes) |
 | [0697-degree-of-an-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0697-degree-of-an-array) |
+| [0804-unique-morse-code-words](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0804-unique-morse-code-words) |
 | [0904-fruit-into-baskets](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0904-fruit-into-baskets) |
 | [1002-find-common-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1002-find-common-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0020-valid-parentheses) |
+| [0804-unique-morse-code-words](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0804-unique-morse-code-words) |
 | [0856-score-of-parentheses](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1002-find-common-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1002-find-common-characters) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0724-find-pivot-index) |
+| [0804-unique-morse-code-words](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0804-unique-morse-code-words) |
 | [0904-fruit-into-baskets](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0904-fruit-into-baskets) |
 | [1002-find-common-characters](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/1004-max-consecutive-ones-iii) |
