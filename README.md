@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0136-single-number) |
 | [0503-next-greater-element-ii](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0503-next-greater-element-ii) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0697-degree-of-an-array) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/Nikhilesh-2008/ANNIHILATOR/tree/master/0136-single-number) |
 ## Brainteaser
 |  |
 | ------- |
